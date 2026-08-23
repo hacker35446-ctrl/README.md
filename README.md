@@ -4,7 +4,7 @@ Hi there, I'm 0XEA. 👋
 I build robust, high-performance software from the ground up. My primary focus lies in systems programming, memory optimization, and algorithmic efficiency. I rely on C/C++ and Assembly for extracting maximum hardware performance, while leveraging Python for rapid tooling, automation, and infrastructure development.
 
 🛠️ Tech Stack & Arsenal
-Languages: C | C++ | Assembly (x86/x64) | Python
+Languages: C++ | Assembly (x86/x64) | Python
 Core Competencies: Systems Architecture | Bare-metal Programming | Memory Management | Concurrency
 Toolchain: Linux | GCC / Clang | GDB / Valgrind | CMake | Git
 
